@@ -1,0 +1,1 @@
+alert ("Salom men Madina man mening web sahifamga xush kelibsiz!");
